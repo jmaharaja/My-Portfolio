@@ -82,7 +82,7 @@ export const Contact: React.FC = () => {
         <div className="flex flex-col items-start mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 font-mono text-xs text-neon-lime uppercase tracking-wider mb-3">
             <Mail className="w-3.5 h-3.5 text-neon-lime" />
-            <span>Section 12 // Direct Communication</span>
+            <span>Section 11 // Direct Communication</span>
           </div>
           <h2 className="font-display font-black text-4xl sm:text-5xl lg:text-6xl tracking-tight text-white">
             GET IN <span className="text-neon-lime text-glow-lime">TOUCH.</span>
@@ -145,7 +145,12 @@ export const Contact: React.FC = () => {
               <div className="p-5 rounded-2xl glass-card border border-white/10">
                 <Phone className="w-5 h-5 text-neon-lime mb-2" />
                 <span className="text-[11px] font-mono text-slate-400 block">Phone</span>
-                <span className="text-xs font-semibold text-slate-200">{personal.phone}</span>
+                <a
+                  href={`tel:${personal.phone}`}
+                  className="text-xs font-semibold text-slate-200 hover:text-neon-lime transition-colors"
+                >
+                  {personal.phone}
+                </a>
               </div>
             </div>
 
@@ -168,7 +173,7 @@ export const Contact: React.FC = () => {
                         LinkedIn
                       </span>
                       <span className="text-[11px] font-mono text-slate-400">
-                        /in/maharaja-j-jmr555
+                        /in/maharaja-j-jmr555/
                       </span>
                     </div>
                   </div>

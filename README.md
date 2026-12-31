@@ -1,6 +1,6 @@
 # 🌌 MAHARAJA — Next-Gen Cinematic Developer Portfolio
 
-A production-quality, award-winning personal developer portfolio and interactive digital experience built for **Maharaja**, final-year M.Sc. Computer Science student, elected Department President, and aspiring software developer.
+A production-quality, award-winning personal developer portfolio and interactive digital experience built for **Maharaja**, final-year M.Sc. Computer Science student and aspiring software developer.
 
 Designed with a high-end combination of Apple-inspired minimalism, movie title cinematic pacing, interactive Three.js 3D space, glassmorphism, and neon lime/cyan accents.
 
@@ -54,17 +54,17 @@ Your portrait image is already installed and visible on the website:
 
 ## 🛠️ Central Profile Data (`src/data/profile.ts`)
 
-All personal information, links, education, skills, projects, leadership, and timeline data are centralized in a single typed configuration file: **[`src/data/profile.ts`](file:///c:/Users/pappu/OneDrive/Pictures/Desktop/Portfolio/src/data/profile.ts)**.
+All personal information, links, education, skills, projects, and timeline data are centralized in a single typed configuration file: **[`src/data/profile.ts`](file:///d:/Portfolio/My-Portfolio-main/src/data/profile.ts)**.
 
 ### 1. Update Name, Email & Social Links
 In `src/data/profile.ts`, under `personal`:
 ```typescript
 personal: {
   name: "Maharaja",
-  email: "your.real.email@example.com", // <-- Update your email
-  phone: "+91 98765 43210",              // <-- Optional phone number
+  email: "jmaharaja555@gmail.com",
+  phone: "+916385843391",
   githubUrl: "https://github.com/jmaharaja",
-  linkedinUrl: "https://www.linkedin.com/in/maharaja-j-jmr555",
+  linkedinUrl: "https://www.linkedin.com/in/maharaja-j-jmr555/",
   location: "Tamil Nadu, India",
 }
 ```
@@ -77,9 +77,10 @@ education: [
     degree: "Master of Science (M.Sc.)",
     specialization: "Computer Science",
     status: "Final Year Student",
-    institution: "Insert Your University Name", // <-- Update college name
-    period: "2023 - 2025",
-    location: "City, State",
+    institution: "Rajapalayam Rajus' College, Rajapalayam",
+    university: "Madurai Kamaraj University",
+    period: "2023 - 2025 (Expected Completion)",
+    location: "Rajapalayam, Tamil Nadu",
     coursework: [ ... ]
   }
 ]
@@ -109,14 +110,6 @@ Each project includes:
 - `problemStatement`, `proposedSolution`, `technologies`, `contribution`, `highlights`
 - `githubUrl`, `liveUrl`, `image`
 
-### 5. Update Department President Information
-In `src/data/profile.ts`, under `leadership`:
-- `role`: "Department President"
-- `context`: Student council election
-- `selectionMethod`: Elected Department President
-- `statement`: Leadership philosophy quote
-- `coreResponsibilities` & `values`
-
 ---
 
 ## 🎨 Theme, Colors & Animation Customization
@@ -136,20 +129,19 @@ In `src/data/profile.ts`, under `leadership`:
 1. **Interactive 3D Particle Constellation**: Three.js background with dynamic connecting lines and mouse-reactive rotation (graceful 2D canvas fallback).
 2. **Cinematic Opening Title Sequence**: Glowing initial "M", animated laser progress bar, and instant "Skip Intro" option.
 3. **Hero Section with 3D Tilt**: Interactive portrait frame with depth perspective, rotating cyber ring, and floating glass status cards.
-4. **All 13 Comprehensive Sections**:
+4. **All 12 Comprehensive Sections**:
    - Section 1: Hero
    - Section 2: About Me (*"MORE THAN JUST CODE."*)
    - Section 3: Academic Trajectory (M.Sc. CS Final Year)
    - Section 4: Technical Skills (No artificial percentages, categorized interactive cards)
    - Section 5: Complete Project Showcase (6 projects with expandable Deep Dive modal)
-   - Section 6: Leadership & Department President (*"LEADERSHIP IS ABOUT RESPONSIBILITY."* with confetti celebration)
-   - Section 7: Practical Internship (Trainer feedback, code reviews, and assigned tasks)
-   - Section 8: Creative Side (*"The Hunt"* comic series, scriptwriting, and artwork lightbox)
-   - Section 9: Career Objective (Verified quotation statement)
-   - Section 10: Milestones & Trajectory Timeline
-   - Section 11: Resume Section & ATS Preview Modal with Print layout
-   - Section 12: Direct Contact Form with Mailto fallback & one-click email copy
-   - Section 13: Footer with auto-updating copyright & back-to-top
+   - Section 6: Practical Internship (Trainer feedback, code reviews, and assigned tasks)
+   - Section 7: Creative Side (*"The Hunt"* comic series, scriptwriting, and artwork lightbox)
+   - Section 8: Career Objective (Verified quotation statement)
+   - Section 9: Milestones & Trajectory Timeline
+   - Section 10: Resume Section & ATS Preview Modal with Print layout
+   - Section 11: Direct Contact Form with Mailto fallback & one-click email copy
+   - Section 12: Footer with auto-updating copyright & back-to-top
 5. **Command Palette (`Ctrl + K`)**: Quick jump to any section with keyboard navigation.
 6. **Web Audio Synthesizer**: Click, hover, and modal tones without external audio assets.
 7. **Responsive & Mobile Ready**: Tested for desktop, tablet, and mobile layouts.

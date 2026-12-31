@@ -22,7 +22,7 @@ export const CareerObjective: React.FC = () => {
           {/* Badge */}
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-neon-lime/10 border border-neon-lime/30 text-neon-lime text-xs font-mono font-medium mb-8">
             <Target className="w-3.5 h-3.5 text-neon-lime" />
-            <span>Section 09 // Professional Vision & Mission</span>
+            <span>Section 08 // Professional Vision & Mission</span>
           </div>
 
           {/* Quotation Headline */}

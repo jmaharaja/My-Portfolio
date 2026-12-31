@@ -8,7 +8,6 @@ import { About } from './components/About';
 import { Education } from './components/Education';
 import { Skills } from './components/Skills';
 import { Projects } from './components/Projects';
-import { Leadership } from './components/Leadership';
 import { Internship } from './components/Internship';
 import { Creative } from './components/Creative';
 import { CareerObjective } from './components/CareerObjective';
@@ -72,29 +71,26 @@ export function App() {
         {/* Section 5: Complete Project Showcase (6 Projects) */}
         <Projects />
 
-        {/* Section 6: Leadership & Department President */}
-        <Leadership />
-
-        {/* Section 7: Internship Experience */}
+        {/* Section 6: Internship Experience */}
         <Internship />
 
-        {/* Section 8: Creative Side & The Hunt */}
+        {/* Section 7: Creative Side & The Hunt */}
         <Creative />
 
-        {/* Section 9: Career Objective */}
+        {/* Section 8: Career Objective */}
         <CareerObjective />
 
-        {/* Section 10: Experience & Learning Timeline */}
+        {/* Section 9: Experience & Learning Timeline */}
         <Timeline />
 
-        {/* Section 11: Resume Section */}
+        {/* Section 10: Resume Section */}
         <ResumeSection onOpenResumeModal={() => setResumeModalOpen(true)} />
 
-        {/* Section 12: Contact */}
+        {/* Section 11: Contact */}
         <Contact />
       </main>
 
-      {/* Section 13: Footer */}
+      {/* Section 12: Footer */}
       <Footer />
 
       {/* Modals & Dialogs */}

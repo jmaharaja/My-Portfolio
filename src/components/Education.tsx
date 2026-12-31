@@ -1,5 +1,5 @@
 import React from 'react';
-import { GraduationCap, Calendar, MapPin, BookOpen, Edit3, CheckCircle2 } from 'lucide-react';
+import { GraduationCap, Building2, Calendar, MapPin, BookOpen, Edit3, CheckCircle2 } from 'lucide-react';
 import { PROFILE_DATA } from '../data/profile';
 
 export const Education: React.FC = () => {
@@ -59,6 +59,12 @@ export const Education: React.FC = () => {
                     <GraduationCap className="w-4 h-4 text-neon-cyan shrink-0" />
                     <span className="font-semibold text-white">{item.institution}</span>
                   </div>
+                  {item.university && (
+                    <div className="flex items-center gap-2">
+                      <Building2 className="w-4 h-4 text-neon-lime shrink-0" />
+                      <span>{item.university}</span>
+                    </div>
+                  )}
                   <div className="flex items-center gap-2">
                     <Calendar className="w-4 h-4 text-slate-400 shrink-0" />
                     <span>{item.period}</span>

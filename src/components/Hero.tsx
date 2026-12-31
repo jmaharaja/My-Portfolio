@@ -3,7 +3,6 @@ import {
   Sparkles,
   FileText,
   ChevronRight,
-  ShieldCheck,
   Cpu,
 } from 'lucide-react';
 import { PROFILE_DATA } from '../data/profile';
@@ -178,22 +177,11 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeModal }) => {
                   </span>
                 </div>
                 <span className="px-2.5 py-1 rounded-lg bg-neon-lime/15 text-neon-lime text-[10px] font-mono font-bold border border-neon-lime/30 uppercase tracking-wider">
-                  President
+                  Developer
                 </span>
               </div>
 
-              {/* Floating Badge 1: Department President (Top-Right, neatly positioned outside image border) */}
-              <div
-                className="absolute -top-3 -right-3 px-3 py-1.5 rounded-xl glass-panel-lime shadow-lg flex items-center gap-1.5 border border-neon-lime/40 animate-float"
-                style={{ transform: 'translateZ(30px)' }}
-              >
-                <ShieldCheck className="w-3.5 h-3.5 text-neon-lime" />
-                <span className="font-mono text-[11px] font-semibold text-slate-100">
-                  Department President
-                </span>
-              </div>
-
-              {/* Floating Badge 2: AI & Robotics (Bottom-Left) */}
+              {/* Floating Badge: AI & Robotics (Bottom-Left) */}
               <div
                 className="absolute -bottom-3 -left-3 px-3 py-1.5 rounded-xl glass-panel-cyan shadow-lg flex items-center gap-1.5 border border-neon-cyan/40 animate-float-reverse"
                 style={{ transform: 'translateZ(35px)' }}

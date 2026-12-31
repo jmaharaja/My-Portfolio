@@ -21,7 +21,7 @@ export const Internship: React.FC = () => {
         <div className="flex flex-col items-start mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 font-mono text-xs text-neon-cyan uppercase tracking-wider mb-3">
             <Briefcase className="w-3.5 h-3.5 text-neon-cyan" />
-            <span>Section 07 // Professional Mentorship & Practice</span>
+            <span>Section 06 // Professional Mentorship & Practice</span>
           </div>
           <h2 className="font-display font-black text-4xl sm:text-5xl lg:text-6xl tracking-tight text-white">
             PRACTICAL <span className="text-neon-cyan text-glow-cyan">INTERNSHIP.</span>

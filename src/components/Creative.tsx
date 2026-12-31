@@ -41,7 +41,7 @@ export const Creative: React.FC = () => {
         <div className="flex flex-col items-start mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/30 font-mono text-xs text-purple-400 uppercase tracking-wider mb-3">
             <Sparkles className="w-3.5 h-3.5 text-purple-400" />
-            <span>Section 08 // Narrative Architecture & Storytelling</span>
+            <span>Section 07 // Narrative Architecture & Storytelling</span>
           </div>
           <h2 className="font-display font-black text-4xl sm:text-5xl lg:text-6xl tracking-tight text-white">
             TECHNICAL THINKING. <span className="text-purple-400 text-glow-purple">CREATIVE VISION.</span>

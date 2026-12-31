@@ -68,16 +68,12 @@ export const About: React.FC = () => {
             ))}
 
             {/* Quick Core Strengths Bar */}
-            <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-4">
               <div className="p-3 rounded-xl glass-panel text-center">
                 <span className="font-mono text-neon-lime font-bold text-lg block">Final Year</span>
                 <span className="text-xs text-slate-400 font-mono">M.Sc. Comp Science</span>
               </div>
               <div className="p-3 rounded-xl glass-panel text-center">
-                <span className="font-mono text-neon-cyan font-bold text-lg block">President</span>
-                <span className="text-xs text-slate-400 font-mono">Department Council</span>
-              </div>
-              <div className="p-3 rounded-xl glass-panel text-center col-span-2 sm:col-span-1">
                 <span className="font-mono text-purple-400 font-bold text-lg block">The Hunt</span>
                 <span className="text-xs text-slate-400 font-mono">Original Comic Universe</span>
               </div>

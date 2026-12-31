@@ -5,6 +5,7 @@ import {
   Download,
   FileText,
   Mail,
+  Phone,
   MapPin,
   HelpCircle,
 } from 'lucide-react';
@@ -20,7 +21,7 @@ interface ResumeModalProps {
 export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => {
   if (!isOpen) return null;
 
-  const { personal, education, leadership, internship, skills, projects } = PROFILE_DATA;
+  const { personal, education, internship, skills, projects } = PROFILE_DATA;
 
   const handlePrint = () => {
     soundFX.playClick();
@@ -107,6 +108,9 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
                 <Mail className="w-3.5 h-3.5" /> {personal.email}
               </span>
               <span className="flex items-center gap-1">
+                <Phone className="w-3.5 h-3.5" /> {personal.phone}
+              </span>
+              <span className="flex items-center gap-1">
                 <MapPin className="w-3.5 h-3.5" /> {personal.location}
               </span>
               <a
@@ -151,33 +155,13 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
                       {edu.degree} in {edu.specialization}
                     </h3>
                     <p className="text-xs text-slate-600">
-                      {edu.institution} • {edu.location}
+                      {edu.institution}
+                      {edu.university ? ` • ${edu.university}` : ''} • {edu.location}
                     </p>
                   </div>
                   <span className="font-mono text-xs text-slate-500 shrink-0">{edu.period}</span>
                 </div>
               ))}
-            </div>
-          </div>
-
-          {/* Leadership Achievement */}
-          <div className="mb-6">
-            <h2 className="text-xs font-bold uppercase tracking-widest text-slate-500 mb-2 border-b border-slate-200 pb-1">
-              Leadership & Governance
-            </h2>
-            <div className="text-xs sm:text-sm">
-              <div className="flex justify-between items-start font-semibold text-slate-900">
-                <span>{leadership.role} — Student Council</span>
-                <span className="text-xs font-mono text-slate-500">Student Council</span>
-              </div>
-              <p className="text-xs text-slate-600 italic mt-0.5 mb-2">
-                {leadership.electionHighlights}
-              </p>
-              <ul className="list-disc list-inside text-xs text-slate-700 flex flex-col gap-1">
-                {leadership.coreResponsibilities.slice(0, 3).map((r, i) => (
-                  <li key={i}>{r}</li>
-                ))}
-              </ul>
             </div>
           </div>
 

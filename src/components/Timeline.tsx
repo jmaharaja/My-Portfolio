@@ -7,8 +7,6 @@ export const Timeline: React.FC = () => {
 
   const getTagColor = (tag: string) => {
     switch (tag) {
-      case 'Leadership':
-        return 'bg-neon-lime/10 text-neon-lime border-neon-lime/30';
       case 'Experience':
         return 'bg-neon-cyan/10 text-neon-cyan border-neon-cyan/30';
       case 'Creative':
@@ -27,7 +25,7 @@ export const Timeline: React.FC = () => {
         <div className="flex flex-col items-start mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 font-mono text-xs text-neon-lime uppercase tracking-wider mb-3">
             <Clock className="w-3.5 h-3.5 text-neon-lime" />
-            <span>Section 10 // Chronological Evolution</span>
+            <span>Section 09 // Chronological Evolution</span>
           </div>
           <h2 className="font-display font-black text-4xl sm:text-5xl lg:text-6xl tracking-tight text-white">
             MILESTONES & <span className="text-neon-lime text-glow-lime">TRAJECTORY.</span>

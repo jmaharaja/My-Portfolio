@@ -17,7 +17,6 @@ export const Footer: React.FC = () => {
     { label: 'About', href: '#about' },
     { label: 'Skills', href: '#skills' },
     { label: 'Projects', href: '#projects' },
-    { label: 'Leadership', href: '#leadership' },
     { label: 'Creative', href: '#creative' },
     { label: 'Contact', href: '#contact' },
   ];

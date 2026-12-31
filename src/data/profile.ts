@@ -31,6 +31,7 @@ export interface EducationItem {
   specialization: string;
   status: string;
   institution: string;
+  university?: string;
   period: string;
   location: string;
   coursework: string[];
@@ -49,16 +50,6 @@ export interface InternshipItem {
   technologies: string[];
   keyLearnings: string[];
   isEditablePlaceholder: boolean;
-}
-
-export interface LeadershipItem {
-  role: string;
-  context: string;
-  selectionMethod: string;
-  electionHighlights: string;
-  coreResponsibilities: string[];
-  values: string[];
-  statement: string;
 }
 
 export interface CreativeItem {
@@ -92,7 +83,6 @@ export interface ProfileData {
     resumePath: string;
   };
   education: EducationItem[];
-  leadership: LeadershipItem;
   internship: InternshipItem;
   skills: SkillCategory[];
   projects: ProjectItem[];
@@ -127,15 +117,14 @@ export const PROFILE_DATA: ProfileData = {
     fullBio: [
       "As a final-year M.Sc. Computer Science postgraduate, my journey bridges deep technical curiosity with creative storytelling. From architectural thinking in software and machine learning models to exploring embedded systems and IoT, I treat every technology as a medium to build meaningful, human-centered systems.",
       "My technical exploration spans Python, Flask, SQL, data science pipelines with Pandas & NumPy, AI classification frameworks, and hardware experimentation with Arduino & Raspberry Pi. I have built academic and exploratory prototypes ranging from healthcare digitalization architectures to offline assistant robotics concepts.",
-      "Beyond programming, I served as Department President for my department. That leadership experience sharpened my ability to listen to student concerns, communicate with clarity, coordinate faculty-student dialogues, and lead with accountability.",
       "Simultaneously, my creative writing—exemplified by 'The Hunt', my original fantasy-mystery comic universe—informs my approach to UI/UX and product architecture: every interface must tell an intuitive story, every workflow must respect the user's journey, and code should be as structured as a well-crafted narrative."
     ],
     careerObjective: "To begin my professional career in the IT industry by applying my knowledge of computer science, programming, and software development to solve real-world problems. I aim to continuously enhance my technical skills, gain practical industry experience, and contribute to innovative projects in software development, Artificial Intelligence, and emerging technologies while growing as a skilled and responsible IT professional.",
     location: "Tamil Nadu, India",
-    email: "maharaja.cs.dev@gmail.com", // [EDITABLE PLACEHOLDER: Update with your primary email]
-    phone: "+91 • Available upon inquiry", // [EDITABLE: Optional phone number]
+    email: "jmaharaja555@gmail.com",
+    phone: "+916385843391",
     githubUrl: "https://github.com/jmaharaja",
-    linkedinUrl: "https://www.linkedin.com/in/maharaja-j-jmr555",
+    linkedinUrl: "https://www.linkedin.com/in/maharaja-j-jmr555/",
     profilePhoto: "/images/profile.jpeg",
     profilePhotoFallback: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80",
     resumePath: "/resume.pdf"
@@ -146,9 +135,10 @@ export const PROFILE_DATA: ProfileData = {
       degree: "Master of Science (M.Sc.)",
       specialization: "Computer Science",
       status: "Final Year Student",
-      institution: "[Your College / University Name]", // [EDITABLE PLACEHOLDER: Insert your college name]
-      period: "2023 - 2025 (Expected Completion)", // [EDITABLE: Update start and expected graduation year]
-      location: "[City / Campus Location]", // [EDITABLE: Insert city]
+      institution: "Rajapalayam Rajus' College, Rajapalayam",
+      university: "Madurai Kamaraj University",
+      period: "2023 - 2025 (Expected Completion)",
+      location: "Rajapalayam, Tamil Nadu",
       coursework: [
         "Advanced Data Structures & Algorithms",
         "Artificial Intelligence & Machine Learning",
@@ -157,44 +147,25 @@ export const PROFILE_DATA: ProfileData = {
         "Computer Networks & Cybersecurity Concepts",
         "Internet of Things (IoT) & Embedded Systems"
       ],
-      isEditablePlaceholder: true
+      isEditablePlaceholder: false
     },
     {
       degree: "Bachelor of Science (B.Sc.)",
       specialization: "Computer Science / Allied Studies",
       status: "Graduated",
-      institution: "[Undergraduate College / University Name]", // [EDITABLE PLACEHOLDER: Insert UG college]
-      period: "[Start Year] - [Graduation Year]", // [EDITABLE]
-      location: "[City, State]", // [EDITABLE]
+      institution: "Rajapalayam Rajus' College, Rajapalayam",
+      university: "Madurai Kamaraj University",
+      period: "2020 - 2023",
+      location: "Rajapalayam, Tamil Nadu",
       coursework: [
         "Core Programming in Python & C/C++",
         "Object Oriented Programming (OOP)",
         "Relational Databases & SQL",
         "Web Technologies (HTML, CSS, JS)"
       ],
-      isEditablePlaceholder: true
+      isEditablePlaceholder: false
     }
   ],
-
-  leadership: {
-    role: "Department President",
-    context: "Student Council Leadership",
-    selectionMethod: "Elected Department President",
-    electionHighlights: "Elected by fellow students to represent the department, entrusted to lead student initiatives and foster constructive faculty-student dialogue.",
-    coreResponsibilities: [
-      "Represented student voices, concerns, and academic initiatives before faculty and department heads.",
-      "Facilitated constructive communication and transparent coordination between peers, student teams, and professors.",
-      "Organized department symposiums, technical seminars, and collaborative academic activities.",
-      "Fostered an inclusive, respectful, and high-energy department environment grounded in fairness and accountability."
-    ],
-    values: [
-      "Student Trust & Accountability",
-      "Empathetic Communication",
-      "Constructive Faculty Dialogue",
-      "Collaborative Problem Solving"
-    ],
-    statement: "Leadership is about responsibility and student trust. Serving as Department President taught me how to listen actively, mediate objectively, coordinate diverse groups toward shared goals under real-world deadlines, and lead with accountability."
-  },
 
   internship: {
     role: "Software / IT Intern",
@@ -499,13 +470,6 @@ export const PROFILE_DATA: ProfileData = {
       subtitle: "Advanced Computing, AI/ML & Project Synthesis",
       tag: "Academic",
       description: "Deepening focus in machine learning algorithms, database optimization, distributed systems, and developing the Penguin Hospital healthcare digitalization architecture."
-    },
-    {
-      year: "2024",
-      title: "Elected Department President",
-      subtitle: "Student Council Leadership & Representation",
-      tag: "Leadership",
-      description: "Elected by fellow students to represent department interests, foster student-faculty dialogue, organize academic activities, and uphold student responsibility."
     },
     {
       year: "2024",

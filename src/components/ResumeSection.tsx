@@ -24,7 +24,7 @@ export const ResumeSection: React.FC<ResumeSectionProps> = ({ onOpenResumeModal 
           <div className="flex flex-col items-start text-left">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-neon-lime/10 border border-neon-lime/30 text-neon-lime text-xs font-mono mb-3">
               <FileText className="w-3.5 h-3.5" />
-              <span>Section 11 // Verified Profile Document</span>
+              <span>Section 10 // Verified Profile Document</span>
             </div>
             <h3 className="font-display font-black text-2xl md:text-3xl text-white">
               Curriculum Vitae & Resume
